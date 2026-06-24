@@ -1,16 +1,30 @@
-## Hi there 👋
+ Hi there 👋, I'm Muhammed Nihal
 
-<!--
-**Nihal91888/Nihal91888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
+🤖 AI & Machine Learning Enthusiast
+💻 Passionate about Software Development and Computer Vision
 
-Here are some ideas to get you started:
+ 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🌱 Currently learning AI, Machine Learning, and Data Science
+ 🔭 Working on Smart City CCTV Enhancement using Computer Vision
+ 💡 Interested in AI, NLP, Computer Vision, and Web Development
+ 💻 Skilled in Python, Java, C, C++, SQL, and OpenCV
+ 📚 Always exploring new technologies and building innovative projects
+
+ 🛠️ Technologies & Tools
+
+ Languages: Python, Java, C, C++, SQL
+ AI/ML: Machine Learning, Computer Vision, OpenCV
+ Databases: MySQL, PostgreSQL
+ Tools: Git, GitHub, VS Code
+
+ 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nihal91888\&show_icons=true)
+
+ 📫 Connect With Me
+
+ GitHub: https://github.com/Nihal91888
+
+⭐ Feel free to explore my repositories and connect with me!
